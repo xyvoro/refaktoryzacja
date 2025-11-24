@@ -1,0 +1,6 @@
+<resources>
+    <color name="kolor_tla">#FFFFFF</color>
+    <color name="kolor_tekstu_tytul">#000000</color>
+    <color name="kolor_primary">#2196F3</color>
+    <color name="kolor_tekstu_przycisk">#FFFFFF</color>
+</resources>

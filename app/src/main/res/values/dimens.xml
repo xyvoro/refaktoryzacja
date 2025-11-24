@@ -1,0 +1,6 @@
+<resources>
+    <dimen name="domyslny_padding">16dp</dimen>
+    <dimen name="rozmiar_tytul">24sp</dimen>
+    <dimen name="duzy_margines_dol">24dp</dimen>
+    <dimen name="rozmiar_przycisk">20sp</dimen>
+</resources>
